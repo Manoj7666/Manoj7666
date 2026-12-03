@@ -1,4 +1,4 @@
-# Hi, My name is Manoj, BCA III# Hi there, I'm Manoj 👋
+# Hi, My name is Manoj, BCA III Hi there, I'm Manoj 👋
 
 I'm an IT student passionate about building practical software, exploring how systems work under the hood, and learning new technologies every day.
 
